@@ -1,3 +1,5 @@
+![Secure AI Gateway](docs/images/cover.png)
+
 # Secure AI Gateway
 
 A policy-enforcing reverse proxy that sits between your users, apps and any OpenAI-compatible LLM endpoint - authenticating callers, redacting PII and secrets, screening prompt injection on the way in, catching leaks and unsafe output on the way out, and writing a tamper-evident audit trail of every decision.
